@@ -1,57 +1,88 @@
 # 🚗 Electric Vehicle Data Analysis Dashboard
 
-An interactive Tableau dashboard that analyzes Electric Vehicle (EV) population data to uncover trends in vehicle adoption, manufacturers, electric range, and geographic distribution. The dashboard enables users to explore key insights through interactive filters and visualizations.
+<p align="center">
+  <img src="dashboard.png" alt="Dashboard Preview" width="100%">
+</p>
+
+<p align="center">
+
+![Tableau](https://img.shields.io/badge/Tableau-Data%20Visualization-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![CSV](https://img.shields.io/badge/Dataset-CSV-2E8B57?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Completed-blue?style=for-the-badge)
+
+</p>
 
 ---
 
-## 📌 Project Overview
+## 📖 Project Overview
 
-The objective of this project is to visualize and analyze Electric Vehicle population data using Tableau. The dashboard provides an easy-to-understand overview of EV adoption patterns, popular manufacturers, model year trends, CAFV eligibility, and state-wise distribution.
-
-This project demonstrates data visualization skills and dashboard design using Tableau.
+This project presents an interactive **Electric Vehicle (EV) Data Analysis Dashboard** built using **Tableau**. The dashboard transforms raw EV population data into meaningful visual insights, helping users explore adoption trends, manufacturer performance, electric range, vehicle types, and geographic distribution through interactive visualizations.
 
 ---
 
-## 📊 Dashboard Preview
+## 🎯 Objectives
 
-> **Add your dashboard screenshot here**
-
-![Dashboard Preview](dashboard.png)
-
----
-
-## 🛠️ Tools Used
-
-- Tableau Public
-- CSV Dataset
+- Analyze electric vehicle adoption trends
+- Compare Battery Electric Vehicles (BEV) and Plug-in Hybrid Electric Vehicles (PHEV)
+- Identify top-performing manufacturers
+- Explore state-wise EV distribution
+- Visualize electric range across vehicles
+- Build an interactive dashboard for business insights
 
 ---
 
-## 📈 Dashboard Features
+# 📊 Dashboard Preview
 
-- 📌 Total Electric Vehicles KPI
-- 📌 Average Electric Range
-- 📌 Battery Electric Vehicles (BEV) vs Plug-in Hybrid Electric Vehicles (PHEV)
-- 📌 Vehicle Distribution by Model Year
-- 📌 Vehicle Distribution by State
-- 📌 Top 10 Vehicle Manufacturers
-- 📌 CAFV Eligibility Analysis
-- 📌 Vehicle Model Summary
-- 📌 Interactive Filters
+> Interactive Tableau Dashboard
+
+<p align="center">
+<img src="dashboard.png" width="100%">
+</p>
 
 ---
 
-## 📌 Key Insights
+# 📈 Dashboard Features
 
-- Tesla is the leading electric vehicle manufacturer in the dataset.
-- Battery Electric Vehicles (BEVs) make up the majority of registered EVs.
-- EV registrations have increased significantly in recent model years.
-- Electric vehicle adoption varies across different states.
-- Average electric range provides insight into vehicle performance and technological advancements.
+✅ Total Electric Vehicles KPI
+
+✅ Average Electric Range KPI
+
+✅ BEV vs PHEV Distribution
+
+✅ Vehicles by Model Year
+
+✅ State-wise Vehicle Distribution
+
+✅ Top 10 Vehicle Manufacturers
+
+✅ CAFV Eligibility Analysis
+
+✅ Vehicle Model Summary
+
+✅ Interactive Filters
 
 ---
 
-## 📂 Repository Structure
+# 💡 Key Insights
+
+- 🚘 Battery Electric Vehicles (BEVs) account for the majority of registered EVs.
+- 📈 EV registrations have increased significantly in recent years.
+- 🔋 Tesla dominates the EV market in this dataset.
+- 🌎 EV adoption varies across different states.
+- ⚡ Average electric range highlights improvements in EV technology.
+
+---
+
+# 🛠️ Tools Used
+
+| Tool | Purpose |
+|------|---------|
+| Tableau | Dashboard Development & Data Visualization |
+| CSV Dataset | Data Source |
+
+---
+
+# 📂 Repository Structure
 
 ```
 Electric-Vehicle-Data-Analysis/
@@ -64,11 +95,20 @@ Electric-Vehicle-Data-Analysis/
 
 ---
 
-## 📁 Dataset
+# 📊 KPIs Included
 
-**Dataset Name:** Electric Vehicle Population Data
+- Total Vehicles
+- Average Electric Range
+- BEV Percentage
+- PHEV Percentage
 
-The dataset contains information such as:
+---
+
+# 📁 Dataset
+
+**Dataset:** Electric Vehicle Population Data
+
+The dataset includes information such as:
 
 - Vehicle Make
 - Vehicle Model
@@ -81,44 +121,48 @@ The dataset contains information such as:
 
 ---
 
-## 🚀 How to View the Dashboard
+# 🚀 Getting Started
 
-1. Download the repository.
-2. Open `Electric_Vehicle_Dashboard.twbx` using Tableau Public or Tableau Desktop.
-3. Interact with the filters to explore the dashboard.
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/0mkarMishra/Electric-Vehicle-Data-Analysis.git
+```
+
+### 2. Open the Dashboard
+
+Open
+
+```
+Electric_Vehicle_Dashboard.twbx
+```
+
+using **Tableau Public** or **Tableau Desktop**.
 
 ---
 
-## 🎯 Skills Demonstrated
+# 🎯 Skills Demonstrated
 
 - Data Visualization
 - Dashboard Design
 - KPI Development
-- Interactive Filters
-- Geographic Analysis
+- Interactive Dashboard Creation
 - Trend Analysis
+- Geographic Analysis
 - Business Insight Generation
 
 ---
 
-## 📷 Dashboard Highlights
+# 📬 Contact
 
-- Interactive visualizations
-- Dynamic filters
-- Geographic map visualization
-- Clean and professional dashboard layout
-- Business-focused insights
+### Omkar Mishra
 
----
+📧 Email: **omkarm6379@gmail.com**
 
-## 📬 Contact
-
-**Omkar Mishra**
-
-📧 Email: omkarm6379@gmail.com
-
-🔗 GitHub: https://github.com/0mkarMishra
+💻 GitHub: https://github.com/0mkarMishra
 
 ---
 
-⭐ If you found this project helpful, consider giving it a star!
+<p align="center">
+⭐ If you found this project useful, consider giving it a star!
+</p>
